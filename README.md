@@ -3,6 +3,8 @@
 Forge 1.20.1 addon for Refined Storage 1.12.x. It shows a running autocrafting job as a live
 recipe tree.
 
+![Crafting tree mid-job](docs/tree.png)
+
 Open any Crafting Monitor (block or wireless) and press **Tree** to the right of the GUI.
 
 - Left: every task on the network, with progress and how long it has run.
